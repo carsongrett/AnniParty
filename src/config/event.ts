@@ -24,7 +24,8 @@ export type FaqItem = {
   answer: string;
 };
 
-const rsvpDeadline = "Please RSVP by December 15th.";
+const afterParty =
+  "We will be going to BLVD Park in the heights after. - 1119 W 20th Street Houston, TX 77008.";
 
 export const event = {
   name: "The Gretts",
@@ -77,7 +78,7 @@ export const event = {
   /** Leave "" for no calendar description. */
   calendarDescription: "",
 
-  rsvpDeadline,
+  afterParty,
 
   /**
    * The Google reply page, shown in the RSVP section.
